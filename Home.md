@@ -1,0 +1,18 @@
+# TĀḶA IN CARNATIC MUSIC: EXAMPLES
+Tāḷa is the rhythmic framework in Carnatic music and provides a broad structure for rendition and repetition of melodic and rhythmic phrases, motives and improvisations. It consists of fixed length time cycles called āvartana. An āvartana of a tāḷa is divided into basic time units called akṣaras. The akṣaras are grouped into longer time units called beats, which are visually displayed through hand gestures. The sub-beat structure (which decides the number of akṣaras contained per beat) is called naḍe. The first akṣara pulse of an āvartana is called the sama. Most carnatic compositions are set to a specific tāḷa and begin on the sama. However, the compositions can also start after (or before) the cycle starts, and this offset of the start of the composition relative to the sama is called eḍupu, and is often measured in akṣaras. An avartana is also divided into possibly unequal sections called aṅga, which define the structure of the tāḷa. The aṅgas define the visual gestures used to show the progression through the tāḷa. 
+
+* **Tāḷa** = fixed length time cycles called āvartana
+* **Āvartana** = An āvartana of a tāḷa is divided into basic time units called akṣaras
+* **akṣaras** = grouped into longer time units called beats
+* **sub-beat**( node) = decides the number of akṣaras contained per beat
+* **sama**= first akṣara + of an āvartana`
+
+# Example 
+## ĀDI TĀḶA
+Each cycle of ādi tāḷa consists of 32 akṣaras and can be divided into 8 equal beats. A slower variant of ādi tāḷa in 2 kaḷai consists of 64 akṣaras divided into 16 equal beats. The structure of ādi tāḷa is shown below, illustrating some of the terms we introduced above. The beats are numbered, and the akṣaras are shown with time ticks. The sama is shown with x. The examples that follow show ādi tāḷa, ādi tāḷa (vilambita or 2 kalai, with 16 beats) and compositions with 2, 4 and 6 akṣara eḍupu.
+ 
+Resources
+https://compmusic.upf.edu/examples-taala-carnatic
+
+
+https://en.wikipedia.org/wiki/Shruti_(music)
