@@ -38,7 +38,6 @@ Each cycle of ādi tāḷa consists of 32 akṣaras and can be divided into 8 eq
 
  
 Resources
-https://compmusic.upf.edu/examples-taala-carnatic
-
-
-https://en.wikipedia.org/wiki/Shruti_(music)
+1. https://compmusic.upf.edu/examples-taala-carnatic
+1. https://pdfs.semanticscholar.org/ad91/7347eb1a4f018baf89c139c87abf544877a3.pdf
+1. https://en.wikipedia.org/wiki/Shruti_(music)
