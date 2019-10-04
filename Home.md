@@ -10,6 +10,32 @@ Tāḷa is the rhythmic framework in Carnatic music and provides a broad structu
 # Example 
 ## ĀDI TĀḶA
 Each cycle of ādi tāḷa consists of 32 akṣaras and can be divided into 8 equal beats. A slower variant of ādi tāḷa in 2 kaḷai consists of 64 akṣaras divided into 16 equal beats. The structure of ādi tāḷa is shown below, illustrating some of the terms we introduced above. The beats are numbered, and the akṣaras are shown with time ticks. The sama is shown with x. The examples that follow show ādi tāḷa, ādi tāḷa (vilambita or 2 kalai, with 16 beats) and compositions with 2, 4 and 6 akṣara eḍupu.
+
+|Shruti	|Frequency ratio|Frequency(Hertz)|
+|---------------|---------------|----------|
+|	Sa	|	1	|	240	|
+|	Re1	|	32/31	|	252.8	|
+|	Re2	|	16/15	|	256	|
+|	Re3	|	10/9	|	266.6	|
+|	Re4	|	9/8	|	270	|
+|	Ga1	|	32/27	|	284.4	|
+|	Ga2	|	6/5	|	288	|
+|	Ga3	|	5/4	|	300	|
+|	Ga4	|	81/64	|	303.7	|
+|	Ma1	|	4/3	|	320	|
+|	Ma2	|	27/20	|	324	|
+|	Ma3	|	45/32	|	337.5	|
+|	Ma4	|	64/45	|	341.3	|
+|	Pa	|	3/2	|	360	|
+|	Dha1	|	128/81	|	379	|
+|	Dha2	|	8/5	|	384	|
+|	Dha3	|	5/3	|	400	|
+|	Dha4	|	27/16	|	405	|
+|	Ni1	|	16/9	|	426.6	|
+|	Ni2	|	9/5	|	432	|
+|	Ni3	|	15/8	|	450	|
+|	Ni4	|	31/16	|	465	|
+
  
 Resources
 https://compmusic.upf.edu/examples-taala-carnatic
